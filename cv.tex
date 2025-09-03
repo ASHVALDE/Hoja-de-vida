@@ -1,0 +1,44 @@
+% !TEX TS-program = luatex
+% Awesome Source CV LaTeX Template
+%
+% This template has been downloaded from:
+% https://github.com/darwiin/awesome-neue-latex-cv
+%
+% Author:
+% Christophe Roger (Darwiin)
+%
+% Template license:
+% CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+
+\documentclass[localFont,alternative]{yaac-another-awesome-cv}
+\name{Santiago}{Valderrama Monroy}
+\tagline{Estudiante  de Ingenieria Electrica - Desarrollador FullStack}
+\photo{4cm}{fotasa-min}
+\socialinfo{
+	\linkedin{savalderrama}
+	\smartphone{+57 320 319 13 59}
+	\email{savalderrama@unal.edu.co}\\
+	\address{Bogota, Colombia}
+
+\emptySeparator  
+\input{section_headline}
+}
+
+\begin{document}
+
+	\makecvheader
+	\makecvfooter
+		{\textsc{\today}} % \selectlanguage{spanish}\today
+		{\textsc{Santiago Valderrama Monroy}}
+		{\thepage}
+
+   % \input{section_headline}
+	\input{section_competences}				% Section compétence
+	\input{section_experience_short}		% Section expérience
+	\input{section_langues}					% Section langues
+	\input{section_scolarite}				% Section scholarité
+	%\input{section_interets}				% Section intérêts
+	\input{section_projets}
+	\input{section_references} 				% Section références
+
+\end{document}
